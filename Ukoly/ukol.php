@@ -110,5 +110,13 @@ foreach ($points as $point) {
 // 3. Poslední prvek ve čtyřprvkovém poli má index 3 (počítáme od 0)
 echo "Poslední hodnota: " . $points[3];
 ?>
+<?php
+for ($i = 1; $i <= 10; $i++) {
+    for ($j = 1; $j <= 10; $j++) {
+        echo $i . " * " . $j . " = " . ($i * $j) . "<br>";
+    }
+    echo "<br>";
+}
+?>
 </body>
 </html>
